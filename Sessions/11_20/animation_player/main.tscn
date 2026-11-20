@@ -1,0 +1,234 @@
+[gd_scene format=3 uid="uid://ba25r56kh2y3e"]
+
+[ext_resource type="Script" uid="uid://ce0i1ld6sn3t6" path="res://FirstPersonController.gd" id="1_xjdy5"]
+
+[sub_resource type="Animation" id="Animation_ig7tw"]
+resource_name = "MovingPillar"
+length = 5.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../CSGCylinder3D:height")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3.6333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.0, 0.337]
+}
+
+[sub_resource type="Animation" id="Animation_0xm2m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../CSGCylinder3D:height")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../DirectionalLight3D:light_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../DirectionalLight3D:light_energy")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../DirectionalLight3D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.4565238, -2.1820412, 2.1778736)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.385, 0.454, 0.55, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.654093, 0.632127, 0.729657, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_h2yge"]
+resource_name = "day_night_cyle"
+length = 10.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../DirectionalLight3D:light_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 7.584737),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0.57531387, 0.24550325, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../DirectionalLight3D:light_energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 7.584737),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 0.1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../DirectionalLight3D:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 7.7954235),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-1.4565238, -2.1820412, 2.1778736), Vector3(-0.19169071, -1.6375036, 1.5824277)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_top_color")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.035114523, 9.129776),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.385, 0.454, 0.55, 1), Color(0.010968926, 0.12755027, 0.20292768, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../../WorldEnvironment:environment:sky:sky_material:sky_horizon_color")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.035114523, 9.129776),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0.654093, 0.632127, 0.729657, 1), Color(0.12576431, 0.11493153, 0.1574786, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h2yge"]
+_data = {
+&"MovingPillar": SubResource("Animation_ig7tw"),
+&"RESET": SubResource("Animation_0xm2m"),
+&"day_night_cyle": SubResource("Animation_h2yge")
+}
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_21x75"]
+sky_horizon_color = Color(0.654093, 0.632127, 0.729657, 1)
+ground_bottom_color = Color(0.231373, 0.0745098, 0.368627, 1)
+ground_horizon_color = Color(0.654093, 0.632127, 0.729657, 1)
+
+[sub_resource type="Sky" id="Sky_i42iu"]
+sky_material = SubResource("ProceduralSkyMaterial_21x75")
+
+[sub_resource type="Environment" id="Environment_hdf8o"]
+background_mode = 2
+sky = SubResource("Sky_i42iu")
+tonemap_mode = 2
+glow_intensity = 3.6
+glow_strength = 0.22
+glow_bloom = 0.37
+glow_hdr_luminance_cap = 105.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yqa0o"]
+albedo_color = Color(0.607843, 0.431373, 0.619608, 1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7h66u"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vesc2"]
+albedo_color = Color(0.145098, 0.592157, 0.486275, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_x8vtg"]
+material = SubResource("StandardMaterial3D_vesc2")
+
+[node name="Node3D" type="Node3D" unique_id=1170327078]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1208592620]
+root_node = NodePath("../Level/CSGBox3D")
+libraries/ = SubResource("AnimationLibrary_h2yge")
+autoplay = &"day_night_cyle"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1320130176]
+environment = SubResource("Environment_hdf8o")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=517956059]
+transform = Transform3D(0.99560493, 0.0072144866, -0.09337814, 0.0936501, -0.06504721, 0.9934777, 0.0010934476, -0.99785614, -0.065436915, 0, 5.89801, 0)
+
+[node name="Level" type="Node3D" parent="." unique_id=485095236]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Level" unique_id=1250691998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+use_collision = true
+size = Vector3(100, 1, 100)
+material = SubResource("StandardMaterial3D_yqa0o")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="Level" unique_id=1160351900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.205794, 1.49527, -9.32455)
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1161987382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+script = ExtResource("1_xjdy5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=1298847788]
+shape = SubResource("CapsuleShape3D_7h66u")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=901115966]
+mesh = SubResource("CapsuleMesh_x8vtg")
+
+[node name="Neck" type="Node3D" parent="CharacterBody3D" unique_id=1837132071]
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Neck" unique_id=1970365763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.659268, 0)
