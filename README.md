@@ -254,7 +254,6 @@ The course is split into 3 distinct modules each with a unique project:
 - Sound
 - Materials, Models
 
-- Animated Characters
 
 - **DUE: Lab 4**
 
@@ -264,36 +263,34 @@ The course is split into 3 distinct modules each with a unique project:
 
 ## Week 12 - Capstone Presentations and Project Development
 
-### Tuesday 11/17
-
-- **Capstone Presentations**
-- Exporting
-- Review
+### Tuesday 11/17 - NO CLASS
 
 ### Friday 11/20
-
-- Classes, Resources
-- NPCs
-- Navigation
-- Project Development
+- **Capstone Presentations**
 
 ## Week 13 - Project Development
 
-### Tuesday 11/24
 
-- Project Development
+## Tuesday 11/24
+- Classes, Resources
+- Animated Characters
+- Navigation
 
 ### Friday 11/27 - NO CLASS (Thanksgiving Recess)
 
 ## Week 14 - Playtesting
 
 ### Tuesday 12/1
+- NPCs
+- Exporting
+- Review
 
-- Final project playtest
+
 - Project Development
 
 ### Friday 12/4
 
+- Final project playtest
 - Project Development
 
 ## Week 15

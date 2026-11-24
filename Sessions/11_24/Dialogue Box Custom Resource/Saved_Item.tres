@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" path="res://Item.gd" id="1_qpbao"]
+
+[resource]
+script = ExtResource("1_qpbao")
+title = "Sword"
+cost = 10
+strength = 2
+metadata/_custom_type_script = "uid://box2igvpj6qli"

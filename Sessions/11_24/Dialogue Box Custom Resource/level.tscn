@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cett7xvq0h7t5"]
+
+[ext_resource type="Script" uid="uid://t03q7r1lky75" path="res://player.gd" id="1_u52ul"]
+
+[node name="Level" type="Node2D" unique_id=490313103]
+
+[node name="Player" type="Node2D" parent="." unique_id=1354125457]
+script = ExtResource("1_u52ul")
+health = 53
+title = "bob"
+metadata/_custom_type_script = "uid://t03q7r1lky75"
+
+[node name="Player2" type="Node2D" parent="." unique_id=810908184]
+script = ExtResource("1_u52ul")
+title = "beth"
+metadata/_custom_type_script = "uid://t03q7r1lky75"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=35104274]

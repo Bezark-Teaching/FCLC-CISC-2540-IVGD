@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cnf63hj3l2hyd"]
+
+[ext_resource type="Script" uid="uid://t03q7r1lky75" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="Resource" uid="uid://ccyi5muldh1qm" path="res://Items/Sword.tres" id="2_onrkg"]
+
+[node name="Player" type="Node2D" unique_id=1435117210]
+script = ExtResource("1_4flbx")
+title = "Bob"
+held_item = ExtResource("2_onrkg")

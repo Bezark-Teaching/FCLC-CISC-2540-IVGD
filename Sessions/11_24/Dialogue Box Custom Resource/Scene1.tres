@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Dialogue" format=3 uid="uid://c705y13e4wrcy"]
+
+[ext_resource type="Script" uid="uid://bgrl2bxwo0eyj" path="res://line.gd" id="1_3m3vj"]
+[ext_resource type="Script" uid="uid://bnwhigomtwhu3" path="res://dialogue.gd" id="2_ewqim"]
+[ext_resource type="Texture2D" uid="uid://bvuk5pq4t7efl" path="res://icon.svg" id="2_n0lkl"]
+[ext_resource type="Texture2D" uid="uid://caqg1bl86e2qj" path="res://icon2.svg" id="3_lwdwg"]
+
+[sub_resource type="Resource" id="Resource_n0lkl"]
+script = ExtResource("1_3m3vj")
+line = "Hello Friend"
+character_name = "Bob"
+portrait = ExtResource("2_n0lkl")
+metadata/_custom_type_script = "uid://bgrl2bxwo0eyj"
+
+[sub_resource type="Resource" id="Resource_lwdwg"]
+script = ExtResource("1_3m3vj")
+line = "You're Not my friend!"
+character_name = "Mean Bob"
+portrait = ExtResource("3_lwdwg")
+metadata/_custom_type_script = "uid://bgrl2bxwo0eyj"
+
+[resource]
+script = ExtResource("2_ewqim")
+lines_of_dialogue = Array[ExtResource("1_3m3vj")]([SubResource("Resource_n0lkl"), SubResource("Resource_lwdwg")])
+metadata/_custom_type_script = "uid://bnwhigomtwhu3"

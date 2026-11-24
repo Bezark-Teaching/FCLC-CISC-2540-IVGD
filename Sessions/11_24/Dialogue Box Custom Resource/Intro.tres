@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LineOfDialogue" format=3 uid="uid://chn851gx5r7ge"]
+
+[ext_resource type="Texture2D" uid="uid://bvuk5pq4t7efl" path="res://icon.svg" id="1_aqapk"]
+[ext_resource type="Script" uid="uid://bgrl2bxwo0eyj" path="res://line.gd" id="1_x7ex6"]
+
+[resource]
+script = ExtResource("1_x7ex6")
+line = "Hello"
+character_name = "Bob"
+portrait = ExtResource("1_aqapk")
+metadata/_custom_type_script = "uid://bgrl2bxwo0eyj"

@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://cidt6hmkrl2ne"]
+
+[ext_resource type="Script" uid="uid://box2igvpj6qli" path="res://Item.gd" id="1_rfib5"]
+
+[resource]
+script = ExtResource("1_rfib5")
+title = "Stick"
+metadata/_custom_type_script = "uid://box2igvpj6qli"
