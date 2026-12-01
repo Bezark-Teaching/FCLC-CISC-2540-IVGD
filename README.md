@@ -303,7 +303,7 @@ The course is split into 3 distinct modules each with a unique project:
 
 ## Finals Week (12/11 - 12/18)
 
-### 12/11 Capstone and Beyond - Final Exam slot (see Fordham final exam schedule)
+### 12/11 Capstone and Beyond - 1:30-3:30 
 
 - Preparing for the Game Industry: Portfolio and Career Paths
 - AI-YAi-YaII!!!
