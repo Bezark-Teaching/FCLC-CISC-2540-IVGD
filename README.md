@@ -306,12 +306,13 @@ The course is split into 3 distinct modules each with a unique project:
 ### 12/11 Capstone and Beyond - Final Exam slot (see Fordham final exam schedule)
 
 - Preparing for the Game Industry: Portfolio and Career Paths
+- AI-YAi-YaII!!!
 - Playtest party!
 - **DUE: Capstone Project**
 
 # **Necessary Materials:**
 
-- [Godot 4.5](https://godotengine.org/) : An [open source](https://en.wikipedia.org/wiki/Open_source) 2D, 3D and XR game engine.
+- [Godot 4.7](https://godotengine.org/) : An [open source](https://en.wikipedia.org/wiki/Open_source) 2D, 3D and XR game engine.
 - [Github Desktop](https://desktop.github.com/): an industry standard [version control](https://en.wikipedia.org/wiki/Version_control) system
 
 # Resources and Tutorials
