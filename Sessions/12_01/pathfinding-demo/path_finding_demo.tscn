@@ -130,7 +130,6 @@ shape = SubResource("CapsuleShape3D_qkwol")
 mesh = SubResource("CapsuleMesh_1hto6")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="NPC" unique_id=711322798]
-debug_enabled = true
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1383340661]
 transform = Transform3D(1, 0, 0, 0, 0.53729934, 0.84339166, 0, -0.84339166, 0.53729934, 0, 21.030687, 9.780491)

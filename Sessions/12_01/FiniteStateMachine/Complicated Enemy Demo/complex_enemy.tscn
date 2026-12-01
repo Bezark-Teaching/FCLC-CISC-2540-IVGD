@@ -1,19 +1,51 @@
-[gd_scene load_steps=48 format=3 uid="uid://bm37c3vlntpfp"]
+[gd_scene format=3 uid="uid://bm37c3vlntpfp"]
 
-[ext_resource type="Script" path="res://Complex Enemy.gd" id="1_yd604"]
-[ext_resource type="Texture2D" uid="uid://elhe17wqnbtv" path="res://Assets/Main Characters/Ninja Frog/Idle (32x32).png" id="2_t4nli"]
-[ext_resource type="Texture2D" uid="uid://smn4r7nwcqu" path="res://Assets/Main Characters/Ninja Frog/Run (32x32).png" id="3_5spiu"]
-[ext_resource type="Texture2D" path="res://Assets/Main Characters/Ninja Frog/Hit (32x32).png" id="4_hit"]
-[ext_resource type="Texture2D" path="res://Assets/Main Characters/Ninja Frog/Jump (32x32).png" id="5_jump"]
-[ext_resource type="Texture2D" path="res://Assets/Main Characters/Ninja Frog/Fall (32x32).png" id="6_fall"]
-[ext_resource type="Script" path="res://State Machine/state_machine.gd" id="7_sm"]
-[ext_resource type="Script" path="res://State Machine/idle_state.gd" id="8_idle"]
-[ext_resource type="Script" path="res://State Machine/moving_state.gd" id="9_moving"]
-[ext_resource type="Script" path="res://State Machine/jumping_state.gd" id="10_jumping"]
-[ext_resource type="Script" path="res://State Machine/attacking_state.gd" id="11_attacking"]
-[ext_resource type="Script" path="res://State Machine/dying_state.gd" id="12_dying"]
+[ext_resource type="Script" uid="uid://n3jbbe20wic6" path="res://Complex Enemy.gd" id="1_yd604"]
+[ext_resource type="Texture2D" uid="uid://r4loofnvqju0" path="res://Assets/Main Characters/Ninja Frog/Idle (32x32).png" id="2_t4nli"]
+[ext_resource type="Texture2D" uid="uid://b4f1e0i5dvkj1" path="res://Assets/Main Characters/Ninja Frog/Run (32x32).png" id="3_5spiu"]
+[ext_resource type="Texture2D" uid="uid://qarwdqrm47vo" path="res://Assets/Main Characters/Ninja Frog/Hit (32x32).png" id="4_hit"]
+[ext_resource type="Texture2D" uid="uid://bs2lh7vkrordr" path="res://Assets/Main Characters/Ninja Frog/Jump (32x32).png" id="5_jump"]
+[ext_resource type="Texture2D" uid="uid://f8n55pd1vpfp" path="res://Assets/Main Characters/Ninja Frog/Fall (32x32).png" id="6_fall"]
+[ext_resource type="Script" uid="uid://bqlka4p7sygxj" path="res://State Machine/state_machine.gd" id="7_sm"]
+[ext_resource type="Script" uid="uid://bylxv7mkt4upu" path="res://State Machine/idle_state.gd" id="8_idle"]
+[ext_resource type="Script" uid="uid://cq5ougyihmhtw" path="res://State Machine/moving_state.gd" id="9_moving"]
+[ext_resource type="Script" uid="uid://hiq7m73wp7k0" path="res://State Machine/jumping_state.gd" id="10_jumping"]
+[ext_resource type="Script" uid="uid://0i7e60whxa3f" path="res://State Machine/attacking_state.gd" id="11_attacking"]
+[ext_resource type="Script" uid="uid://tvwv22pti0if" path="res://State Machine/dying_state.gd" id="12_dying"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_upiwa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fall"]
+atlas = ExtResource("6_fall")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit1"]
+atlas = ExtResource("4_hit")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit2"]
+atlas = ExtResource("4_hit")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit3"]
+atlas = ExtResource("4_hit")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit4"]
+atlas = ExtResource("4_hit")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit5"]
+atlas = ExtResource("4_hit")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit6"]
+atlas = ExtResource("4_hit")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hit7"]
+atlas = ExtResource("4_hit")
+region = Rect2(192, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_md4ql"]
 atlas = ExtResource("2_t4nli")
@@ -58,6 +90,10 @@ region = Rect2(288, 0, 32, 32)
 [sub_resource type="AtlasTexture" id="AtlasTexture_wrugf"]
 atlas = ExtResource("2_t4nli")
 region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jump"]
+atlas = ExtResource("5_jump")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yssjo"]
 atlas = ExtResource("3_5spiu")
@@ -107,44 +143,16 @@ region = Rect2(320, 0, 32, 32)
 atlas = ExtResource("3_5spiu")
 region = Rect2(352, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit1"]
-atlas = ExtResource("4_hit")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit2"]
-atlas = ExtResource("4_hit")
-region = Rect2(32, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit3"]
-atlas = ExtResource("4_hit")
-region = Rect2(64, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit4"]
-atlas = ExtResource("4_hit")
-region = Rect2(96, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit5"]
-atlas = ExtResource("4_hit")
-region = Rect2(128, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit6"]
-atlas = ExtResource("4_hit")
-region = Rect2(160, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_hit7"]
-atlas = ExtResource("4_hit")
-region = Rect2(192, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jump"]
-atlas = ExtResource("5_jump")
-region = Rect2(0, 0, 32, 32)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_fall"]
-atlas = ExtResource("6_fall")
-region = Rect2(0, 0, 32, 32)
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_fcjre"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fall")
+}],
+"loop": 0,
+"name": &"fall",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hit1")
@@ -167,7 +175,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hit7")
 }],
-"loop": false,
+"loop": 0,
 "name": &"hit",
 "speed": 12.0
 }, {
@@ -205,9 +213,17 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wrugf")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jump")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -246,66 +262,50 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_dt3du")
 }],
-"loop": true,
+"loop": 1,
 "name": &"run",
 "speed": 12.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jump")
-}],
-"loop": false,
-"name": &"jump",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_fall")
-}],
-"loop": false,
-"name": &"fall",
-"speed": 5.0
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6sy7x"]
 radius = 350.956
 
-[node name="Complex Enemy" type="CharacterBody2D"]
+[node name="Complex Enemy" type="CharacterBody2D" unique_id=630456130]
 floor_snap_length = 8.0
 script = ExtResource("1_yd604")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=463393984]
 shape = SubResource("CapsuleShape2D_upiwa")
 
-[node name="Animations" type="AnimatedSprite2D" parent="."]
+[node name="Animations" type="AnimatedSprite2D" parent="." unique_id=2027489428]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_fcjre")
 animation = &"run"
 
-[node name="Navigation" type="NavigationAgent2D" parent="."]
+[node name="Navigation" type="NavigationAgent2D" parent="." unique_id=985934088]
 
-[node name="Vision" type="Area2D" parent="."]
+[node name="Vision" type="Area2D" parent="." unique_id=67822325]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Vision"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vision" unique_id=1043964792]
 shape = SubResource("CircleShape2D_6sy7x")
 
-[node name="StateMachine" type="Node" parent="."]
+[node name="StateMachine" type="Node" parent="." unique_id=1254617771]
 script = ExtResource("7_sm")
 initial_state = NodePath("Idle")
 
-[node name="Idle" type="Node" parent="StateMachine"]
+[node name="Idle" type="Node" parent="StateMachine" unique_id=569123868]
 script = ExtResource("8_idle")
 
-[node name="Moving" type="Node" parent="StateMachine"]
+[node name="Moving" type="Node" parent="StateMachine" unique_id=1561209582]
 script = ExtResource("9_moving")
 
-[node name="Jumping" type="Node" parent="StateMachine"]
+[node name="Jumping" type="Node" parent="StateMachine" unique_id=1552000369]
 script = ExtResource("10_jumping")
 
-[node name="Attacking" type="Node" parent="StateMachine"]
+[node name="Attacking" type="Node" parent="StateMachine" unique_id=2033104748]
 script = ExtResource("11_attacking")
 
-[node name="Dying" type="Node" parent="StateMachine"]
+[node name="Dying" type="Node" parent="StateMachine" unique_id=638734093]
 script = ExtResource("12_dying")
 
 [connection signal="body_entered" from="Vision" to="." method="_on_vision_body_entered"]
