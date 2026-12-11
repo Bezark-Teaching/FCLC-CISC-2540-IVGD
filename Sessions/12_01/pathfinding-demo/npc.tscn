@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c5bxjhqtoyhsb"]
+
+[ext_resource type="Script" uid="uid://dn37ws6xk6g7s" path="res://npc.gd" id="1_ideak"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qkwol"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_1hto6"]
+
+[node name="NPC" type="CharacterBody3D" unique_id=1333235957]
+script = ExtResource("1_ideak")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1153368988]
+shape = SubResource("CapsuleShape3D_qkwol")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1988978747]
+mesh = SubResource("CapsuleMesh_1hto6")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1685223733]
+avoidance_enabled = true
+height = 5.0
+radius = 100.0

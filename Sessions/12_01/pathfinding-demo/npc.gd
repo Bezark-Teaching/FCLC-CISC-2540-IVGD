@@ -3,13 +3,14 @@ extends CharacterBody3D
 
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
-@onready var destination: Marker3D = $"../Destination"
+@onready var destination: Marker3D = $"%Destination"
 
 
 func _ready() -> void:
 	$NavigationAgent3D.target_position = destination.position
 
 func _physics_process(delta: float) -> void:
+	$NavigationAgent3D.target_position = destination.global_position
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta

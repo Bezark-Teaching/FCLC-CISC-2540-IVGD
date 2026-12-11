@@ -1,7 +1,8 @@
 # Top of Mind
-- [Custom Dialogue Example](https://github.com/Bezark-Teaching/FCLC-CISC-2540-IVGD/tree/main/Modules/2D/7-Patterns/Dialogue%20Box%20Custom%20Resource)
-- Capstone presentations begin on friday!
-- [POPULATE the Capstone Whiteboard](https://www.tldraw.com/f/_XoHjdER73TZO7sg7E2U-?d=v-320.-516.2311.1615.page) by Friday!
+- Turn in your Campstone games and any missing assignments by end of day 12/11!
+- Please fill out the course evaluations.
+- [Careers in game design](https://docs.google.com/presentation/d/1i-RZGlzN65DgH-2sKYvK31pYVswlGjqj9AYbDTiazo0/edit?usp=sharing)
+- [AI Starter Kit](https://github.com/Bezark-Teaching/pi-godot-starter)
 
 # FCLC Undergraduate Introduction to Video Game Design Syllabus
 
